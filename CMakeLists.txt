@@ -29,9 +29,9 @@ target_link_libraries(OpenGLBase glfw)
 find_package(OpenGL REQUIRED)
 target_link_libraries(OpenGLBase OpenGL::GL)
 
-add_custom_target(copy_assets ALL
-	COMMAND ${CMAKE_COMMAND} -E copy_directory
-	"${CMAKE_SOURCE_DIR}/Assets"
-	"$<TARGET_FILE_DIR:OpenGLBase>/Assets"
-	COMMENT "Updating Assets folder..."
-)
+# add_custom_target(copy_assets ALL
+# 	COMMAND ${CMAKE_COMMAND} -E copy_directory
+# 	"${CMAKE_SOURCE_DIR}/Assets"
+# 	"$<TARGET_FILE_DIR:OpenGLBase>/Assets"
+# 	COMMENT "Updating Assets folder..."
+# )
