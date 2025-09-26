@@ -18,10 +18,13 @@ For the editor you can use everything that supports cmake projects but I highly 
 
 ## Useful Commands:
 To create the cmake files:
-cmake -S . -B "build" -DCMAKE_EXPORT_COMPILE_COMMANDS=1
+
+``cmake -S . -B "build" -DCMAKE_EXPORT_COMPILE_COMMANDS=1``
 
 To build:
-cmake --build "build"
+
+``cmake --build "build"``
 
 To run:
+
 Excecute the file inside your build folder.
